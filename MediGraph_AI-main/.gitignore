@@ -12,3 +12,8 @@ venv/
 .claude/
 .pytest_cache/
 scan_b64.tmp
+
+.env
+venv/
+.venv/
+__pycache__/
